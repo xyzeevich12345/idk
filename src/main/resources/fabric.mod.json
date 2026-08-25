@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "emerald_armor",
+  "version": "${version}",
+  "name": "Emerald Armor",
+  "description": "Adds emerald armor that is slightly better than gold armor.",
+  "authors": ["Player"],
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.emeraldarmor.EmeraldArmorMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "fabric-api": "*"
+  }
+}
